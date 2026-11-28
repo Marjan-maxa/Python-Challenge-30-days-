@@ -1,63 +1,63 @@
 # Challenge --1
 
-# import requests
+import requests
 
-# url = "https://jsonplaceholder.typicode.com/posts"
-# response = requests.get(url, timeout=10)
-# response.raise_for_status()
-# data = response.json()
-# print(data)
-# print("Total Post :", len(data))
+url = "https://jsonplaceholder.typicode.com/posts"
+response = requests.get(url, timeout=10)
+response.raise_for_status()
+data = response.json()
+print(data)
+print("Total Post :", len(data))
 
 
 # Challenge -- 2
 
-# import requests
-# import json
+import requests
+import json
 
-# url = "https://jsonplaceholder.typicode.com/posts"
-# response = requests.get(url, timeout=10)
-# data = response.json()
-# filtered_data = []
+url = "https://jsonplaceholder.typicode.com/posts"
+response = requests.get(url, timeout=10)
+data = response.json()
+filtered_data = []
 
-# for filter in data:
-#     if filter["userId"] == 2:
-#         filtered_data.append(filter)
+for filter in data:
+    if filter["userId"] == 2:
+        filtered_data.append(filter)
 
 
-# print("Filtered Posts :", len(filtered_data))
+print("Filtered Posts :", len(filtered_data))
 
-# print("Filtered Data :", filtered_data)
+print("Filtered Data :", filtered_data)
 
 
 # Challenge -- 3
 
 
-# import requests
-# import json
+import requests
+import json
 
-# url = "https://jsonplaceholder.typicode.com/posts"
-# response = requests.get(url, timeout=10)
-# data = response.json()
-# filtered_data = []
+url = "https://jsonplaceholder.typicode.com/posts"
+response = requests.get(url, timeout=10)
+data = response.json()
+filtered_data = []
 
-# for filter in data:
-#     if filter["userId"] == 1:
-#         filtered_data.append(filter)
-
-
-# print("Filtered Posts :", len(filtered_data))
+for filter in data:
+    if filter["userId"] == 1:
+        filtered_data.append(filter)
 
 
-# with open("user2_posts.json", "w", encoding="utf-8") as file:
-#     json.dump(
-#         filtered_data,
-#         file,
-#         indent=4,
-#     )
+print("Filtered Posts :", len(filtered_data))
 
 
-# # challenge -- 4
+with open("user2_posts.json", "w", encoding="utf-8") as file:
+    json.dump(
+        filtered_data,
+        file,
+        indent=4,
+    )
+
+
+# challenge -- 4
 
 with open("user2_posts.json", "r", encoding="utf-8") as file:
     saved_data = json.load(
